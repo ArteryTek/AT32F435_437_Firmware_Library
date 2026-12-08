@@ -111,6 +111,170 @@ lang=EN-US style='font-size:16.0pt;font-family:"Arial",sans-serif;color:#0070C0'
 Firmware Library</span></i></b></p>
 
 <p class=MsoNormal style='word-break:break-all'><b><span lang=EN-US
+style='font-family:"Arial",sans-serif;color:#7030A0'>V2.2.7-2026/11/16</span></b></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US>CMSIS</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>at32f435_437.h</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>新增支持</span><span lang=EN-US>AT32F435VPH7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437VPH7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435CIU7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435CIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435RIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435VIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435ZIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437RIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437VIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437ZIT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435VIH7</span><span
+style='font-family:宋体'>和</span><span lang=EN-US>AT32F437VIH7</span><span
+style='font-family:宋体'>等</span><span lang=EN-US>12</span><span
+style='font-family:宋体'>个型号。</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>Startup</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>新增支持</span><span lang=EN-US>AT32F435xI</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437xI</span><span
+style='font-family:宋体'>对应</span><span lang=EN-US>iar</span><span
+style='font-family:宋体'>和</span><span lang=EN-US>gcc</span><span
+style='font-family:宋体'>环境的链接文件。</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>调整</span><span lang=EN-US>_estack</span><span
+style='font-family:宋体'>的描述方式为</span><span lang=EN-US>_estack = ORIGIN(RAM) +
+LENGTH(RAM) - 4;</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>更新部分链接文件的</span><span lang=EN-US>SRAM size</span><span
+style='font-family:宋体'>范围。</span></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US>Drivers</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>FLASH</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>修正宏定义</span><span lang=EN-US>FLASH_BANK1_END_ADDR</span><span
+style='font-family:宋体'>值。</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>新增</span><span lang=EN-US>960K</span><span
+style='font-family:宋体'>和</span><span lang=EN-US>1984K FLASH</span><span
+style='font-family:宋体'>容量所对应的宏定义。</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>PWC</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>更新</span><span lang=EN-US>pwc_ldo_output_voltage_set()</span><span
+style='font-family:宋体'>函数写法，以避免误操作。</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>EDMA</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>修正</span><span lang=EN-US>edma_2d_enable()</span><span
+style='font-family:宋体'>函数中偏移计算问题。</span></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US>Demos</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>SDIO</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>更新所有</span><span lang=EN-US>at32_sdio.c</span><span
+style='font-family:宋体'>，完善</span><span lang=EN-US>SD ERASE</span><span
+style='font-family:宋体'>流程中发送命令</span><span lang=EN-US>CMD33</span><span
+style='font-family:宋体'>后缺失的</span><span lang=EN-US>read R1</span><span
+style='font-family:宋体'>时序，修正</span><span lang=EN-US>ERASE</span><span
+style='font-family:宋体'>操作时可能报</span><span lang=EN-US>TIMEOUT</span><span
+style='font-family:宋体'>的问题。</span></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span style='font-family:宋体'>更新所有文件的</span><span lang=EN-US>License</span><span
+style='font-family:宋体'>声明。</span></p>
+
+<p class=MsoNormal style='word-break:break-all'><b><span lang=EN-US
+style='font-family:"Arial",sans-serif;color:#7030A0'>&nbsp;</span></b></p>
+
+<p class=MsoNormal style='word-break:break-all'><b><span lang=EN-US
+style='font-family:"Arial",sans-serif;color:#7030A0'>V2.2.6-2026/07/16</span></b></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US>CMSIS</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>at32f435_437.h</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>新增支持</span><span lang=EN-US>AT32F435CPU7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435CPT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435RPT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435VPT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F435ZPT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437RPT7</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437VPT7</span><span
+style='font-family:宋体'>和</span><span lang=EN-US>AT32F437ZPT7</span><span
+style='font-family:宋体'>等</span><span lang=EN-US>8</span><span style='font-family:
+宋体'>个型号。</span></p>
+
+<p class=MsoListParagraph style='margin-left:42.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>l<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span><span lang=EN-US>Startup</span></p>
+
+<p class=MsoListParagraph style='margin-left:63.0pt;text-indent:-21.0pt;
+word-break:break-all'><span lang=EN-US style='font-family:Wingdings'>w<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span><span
+style='font-family:宋体'>新增支持</span><span lang=EN-US>AT32F435xP</span><span
+style='font-family:宋体'>、</span><span lang=EN-US>AT32F437xP</span><span
+style='font-family:宋体'>对应</span><span lang=EN-US>iar</span><span
+style='font-family:宋体'>和</span><span lang=EN-US>gcc</span><span
+style='font-family:宋体'>环境的链接文件。</span></p>
+
+<p class=MsoNormal style='word-break:break-all'><b><span lang=EN-US
+style='font-family:"Arial",sans-serif;color:#7030A0'>&nbsp;</span></b></p>
+
+<p class=MsoNormal style='word-break:break-all'><b><span lang=EN-US
 style='font-family:"Arial",sans-serif;color:#7030A0'>V2.2.5-2026/06/02</span></b></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt;

@@ -5,20 +5,7 @@
   **************************************************************************
   *
   * Copyright (c) 2025, Artery Technology, All rights reserved.
-  *
-  * The software Board Support Package (BSP) that is made available to
-  * download from Artery official website is the copyrighted work of Artery.
-  * Artery authorizes customers to use, copy, and distribute the BSP
-  * software and its related documentation for the purpose of design and
-  * development in conjunction with Artery microcontrollers. Use of the
-  * software is governed by this copyright notice and the following disclaimer.
-  *
-  * THIS SOFTWARE IS PROVIDED ON "AS IS" BASIS WITHOUT WARRANTIES,
-  * GUARANTEES OR REPRESENTATIONS OF ANY KIND. ARTERY EXPRESSLY DISCLAIMS,
-  * TO THE FULLEST EXTENT PERMITTED BY LAW, ALL EXPRESS, IMPLIED OR
-  * STATUTORY OR OTHER WARRANTIES, GUARANTEES OR REPRESENTATIONS,
-  * INCLUDING BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY,
-  * FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+  * SPDX-License-Identifier: BSD-3-Clause
   *
   **************************************************************************
   */
@@ -144,9 +131,10 @@ void qspi_gpio_slect(void)
   //  <i> choose which  pin as qspi1 io1 signal
   //  <0=> PA7
   //  <1=> PB10
-  //  <2=> PF9
-  //  <3=> PH3
-  #define QSPI_IO1_PIN_SELECT     2
+  //  <2=> PD12
+  //  <3=> PF9
+  //  <4=> PH3
+  #define QSPI_IO1_PIN_SELECT     4
   #if (QSPI_IO1_PIN_SELECT == 0)
     #define GPIO_IO1_PORT_VALUE  GPIOA
     #define GPIO_IO1_CLOCK_VALUE  0U
@@ -158,11 +146,16 @@ void qspi_gpio_slect(void)
     #define GPIO_IO1_PIN_VALUE    10U
     #define GPIO_IO1_MUX_VALUE    10U
   #elif (QSPI_IO1_PIN_SELECT == 2)
+    #define GPIO_IO1_PORT_VALUE  GPIOD
+    #define GPIO_IO1_CLOCK_VALUE  3U
+    #define GPIO_IO1_PIN_VALUE    12U
+    #define GPIO_IO1_MUX_VALUE    9U
+  #elif (QSPI_IO1_PIN_SELECT == 3)
     #define GPIO_IO1_PORT_VALUE  GPIOF
     #define GPIO_IO1_CLOCK_VALUE  5U
     #define GPIO_IO1_PIN_VALUE    9U
     #define GPIO_IO1_MUX_VALUE    10U
-  #elif (QSPI_IO1_PIN_SELECT == 3)
+  #elif (QSPI_IO1_PIN_SELECT == 4)
     #define GPIO_IO1_PORT_VALUE  GPIOH
     #define GPIO_IO1_CLOCK_VALUE  7U
     #define GPIO_IO1_PIN_VALUE    3U

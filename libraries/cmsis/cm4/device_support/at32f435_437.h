@@ -5,20 +5,7 @@
   **************************************************************************
   *
   * Copyright (c) 2025, Artery Technology, All rights reserved.
-  *
-  * The software Board Support Package (BSP) that is made available to
-  * download from Artery official website is the copyrighted work of Artery.
-  * Artery authorizes customers to use, copy, and distribute the BSP
-  * software and its related documentation for the purpose of design and
-  * development in conjunction with Artery microcontrollers. Use of the
-  * software is governed by this copyright notice and the following disclaimer.
-  *
-  * THIS SOFTWARE IS PROVIDED ON "AS IS" BASIS WITHOUT WARRANTIES,
-  * GUARANTEES OR REPRESENTATIONS OF ANY KIND. ARTERY EXPRESSLY DISCLAIMS,
-  * TO THE FULLEST EXTENT PERMITTED BY LAW, ALL EXPRESS, IMPLIED OR
-  * STATUTORY OR OTHER WARRANTIES, GUARANTEES OR REPRESENTATIONS,
-  * INCLUDING BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY,
-  * FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+  * SPDX-License-Identifier: Apache-2.0
   *
   **************************************************************************
   */
@@ -65,7 +52,14 @@ extern "C" {
     !defined (AT32F437VDT7) && !defined (AT32F437ZDT7) && !defined (AT32F435VCH7) && \
     !defined (AT32F435VDH7) && !defined (AT32F435VGH7) && !defined (AT32F435VMH7) && \
     !defined (AT32F437VCH7) && !defined (AT32F437VDH7) && !defined (AT32F437VGH7) && \
-    !defined (AT32F437VMH7) && !defined (AT32F435RGT7_7) && !defined (AT32F435RMT7_7)
+    !defined (AT32F437VMH7) && !defined (AT32F435CPU7) && !defined (AT32F435CPT7) && \
+    !defined (AT32F435RPT7) && !defined (AT32F435VPT7) && !defined (AT32F435ZPT7) && \
+    !defined (AT32F437RPT7) && !defined (AT32F437VPT7) && !defined (AT32F437ZPT7) && \
+    !defined (AT32F435VPH7) && !defined (AT32F437VPH7) && !defined (AT32F435CIU7) && \
+    !defined (AT32F435CIT7) && !defined (AT32F435RIT7) && !defined (AT32F435VIT7) && \
+    !defined (AT32F435ZIT7) && !defined (AT32F437RIT7) && !defined (AT32F437VIT7) && \
+    !defined (AT32F437ZIT7) && !defined (AT32F435VIH7) && !defined (AT32F437VIH7) && \
+    !defined (AT32F435RGT7_7) && !defined (AT32F435RMT7_7)
 
     #error "Please select first the target device used in your application (in at32f435_437.h file)"
 #endif
@@ -78,7 +72,11 @@ extern "C" {
     defined (AT32F435CDU7) || defined (AT32F435CDT7) || defined (AT32F435RDT7)   || \
     defined (AT32F435VDT7) || defined (AT32F435ZDT7) || defined (AT32F435VCH7)   || \
     defined (AT32F435VDH7) || defined (AT32F435VGH7) || defined (AT32F435VMH7)   || \
-    defined (AT32F435RGT7_7) || defined (AT32F435RMT7_7)
+    defined (AT32F435CPU7) || defined (AT32F435CPT7) || defined (AT32F435RPT7)   || \
+    defined (AT32F435VPT7) || defined (AT32F435ZPT7) || defined (AT32F435RGT7_7) || \
+    defined (AT32F435VPH7) || defined (AT32F435CIU7) || defined (AT32F435CIT7)   || \
+    defined (AT32F435RIT7) || defined (AT32F435VIT7) || defined (AT32F435ZIT7)   || \
+    defined (AT32F435VIH7) || defined (AT32F435RMT7_7)
 
     #define AT32F435xx
 #endif
@@ -88,7 +86,9 @@ extern "C" {
     defined (AT32F437ZCT7) || defined (AT32F437ZGT7) || defined (AT32F437ZMT7) || \
     defined (AT32F437RDT7) || defined (AT32F437VDT7) || defined (AT32F437ZDT7) || \
     defined (AT32F437VCH7) || defined (AT32F437VDH7) || defined (AT32F437VGH7) || \
-    defined (AT32F437VMH7)
+    defined (AT32F437VMH7) || defined (AT32F437RPT7) || defined (AT32F437VPT7) || \
+    defined (AT32F437ZPT7) || defined (AT32F437VPH7) || defined (AT32F437RIT7) || \
+    defined (AT32F437VIT7) || defined (AT32F437ZIT7) || defined (AT32F437VIH7)
 
     #define AT32F437xx
 #endif
@@ -97,46 +97,50 @@ extern "C" {
   * define with package
   */
 #if defined (AT32F435ZCT7) || defined (AT32F435ZGT7) || defined (AT32F435ZMT7) || \
-    defined (AT32F435ZDT7)
+    defined (AT32F435ZDT7) || defined (AT32F435ZPT7) || defined (AT32F435ZIT7)
 
     #define AT32F435Zx
 #endif
 
 #if defined (AT32F435VCT7) || defined (AT32F435VGT7) || defined (AT32F435VMT7) || \
     defined (AT32F435VDT7) || defined (AT32F435VCH7) || defined (AT32F435VDH7) || \
-    defined (AT32F435VGH7) || defined (AT32F435VMH7)
+    defined (AT32F435VGH7) || defined (AT32F435VMH7) || defined (AT32F435VPT7) || \
+    defined (AT32F435VPH7) || defined (AT32F435VIT7) || defined (AT32F435VIH7)
 
     #define AT32F435Vx
 #endif
 
 #if defined (AT32F435RCT7) || defined (AT32F435RGT7)   || defined (AT32F435RMT7)   || \
-    defined (AT32F435RDT7) || defined (AT32F435RGT7_7) || defined (AT32F435RMT7_7)
+    defined (AT32F435RDT7) || defined (AT32F435RGT7_7) || defined (AT32F435RMT7_7) || \
+    defined (AT32F435RPT7) || defined (AT32F435RIT7)
 
     #define AT32F435Rx
 #endif
 
 #if defined (AT32F435CCU7) || defined (AT32F435CGU7) || defined (AT32F435CMU7) || \
     defined (AT32F435CCT7) || defined (AT32F435CGT7) || defined (AT32F435CMT7) || \
-    defined (AT32F435CDU7) || defined (AT32F435CDT7)
+    defined (AT32F435CDU7) || defined (AT32F435CDT7) || defined (AT32F435CPU7) || \
+    defined (AT32F435CPT7) || defined (AT32F435CIU7) || defined (AT32F435CIT7)
 
     #define AT32F435Cx
 #endif
 
 #if defined (AT32F437ZCT7) || defined (AT32F437ZGT7) || defined (AT32F437ZMT7) || \
-    defined (AT32F437ZDT7)
+    defined (AT32F437ZDT7) || defined (AT32F437ZPT7) || defined (AT32F437ZIT7)
 
     #define AT32F437Zx
 #endif
 
 #if defined (AT32F437VCT7) || defined (AT32F437VGT7) || defined (AT32F437VMT7) || \
     defined (AT32F437VDT7) || defined (AT32F437VCH7) || defined (AT32F437VDH7) || \
-    defined (AT32F437VGH7) || defined (AT32F437VMH7)
+    defined (AT32F437VGH7) || defined (AT32F437VMH7) || defined (AT32F437VPT7) || \
+    defined (AT32F437VPH7) || defined (AT32F437VIT7) || defined (AT32F437VIH7)
 
     #define AT32F437Vx
 #endif
 
 #if defined (AT32F437RCT7) || defined (AT32F437RGT7) || defined (AT32F437RMT7) || \
-    defined (AT32F437RDT7)
+    defined (AT32F437RDT7) || defined (AT32F437RPT7) || defined (AT32F437RIT7)
 
     #define AT32F437Rx
 #endif
@@ -156,11 +160,23 @@ extern "C" {
     #define AT32F435xD
 #endif
 
+#if defined (AT32F435CPU7) || defined (AT32F435CPT7) || defined (AT32F435RPT7) || \
+    defined (AT32F435VPT7) || defined (AT32F435ZPT7) || defined (AT32F435VPH7)
+
+    #define AT32F435xP
+#endif
+
 #if defined (AT32F435CGU7) || defined (AT32F435CGT7) || defined (AT32F435RGT7)   || \
     defined (AT32F435VGT7) || defined (AT32F435ZGT7) || defined (AT32F435RGT7_7) || \
     defined (AT32F435VGH7)
 
     #define AT32F435xG
+#endif
+
+#if defined (AT32F435CIU7) || defined (AT32F435CIT7) || defined (AT32F435RIT7)   || \
+    defined (AT32F435VIT7) || defined (AT32F435ZIT7) || defined (AT32F435VIH7)
+
+    #define AT32F435xI
 #endif
 
 #if defined (AT32F435CMU7) || defined (AT32F435CMT7) || defined (AT32F435RMT7)   || \
@@ -182,10 +198,22 @@ extern "C" {
     #define AT32F437xD
 #endif
 
+#if defined (AT32F437RPT7) || defined (AT32F437VPT7) || defined (AT32F437ZPT7) || \
+    defined (AT32F437VPH7)
+
+    #define AT32F437xP
+#endif
+
 #if defined (AT32F437RGT7) || defined (AT32F437VGT7) || defined (AT32F437ZGT7) || \
     defined (AT32F437VGH7)
 
     #define AT32F437xG
+#endif
+
+#if defined (AT32F437RIT7) || defined (AT32F437VIT7) || defined (AT32F437ZIT7) || \
+    defined (AT32F437VIH7)
+
+    #define AT32F437xI
 #endif
 
 #if defined (AT32F437RMT7) || defined (AT32F437VMT7) || defined (AT32F437ZMT7) || \
@@ -213,7 +241,7 @@ extern "C" {
   */
 #define __AT32F435_437_LIBRARY_VERSION_MAJOR    (0x02) /*!< [31:24] major version */
 #define __AT32F435_437_LIBRARY_VERSION_MIDDLE   (0x02) /*!< [23:16] middle version */
-#define __AT32F435_437_LIBRARY_VERSION_MINOR    (0x05) /*!< [15:8]  minor version */
+#define __AT32F435_437_LIBRARY_VERSION_MINOR    (0x07) /*!< [15:8]  minor version */
 #define __AT32F435_437_LIBRARY_VERSION_RC       (0x00) /*!< [7:0]  release candidate */
 #define __AT32F435_437_LIBRARY_VERSION          ((__AT32F435_437_LIBRARY_VERSION_MAJOR << 24)  | \
                                                  (__AT32F435_437_LIBRARY_VERSION_MIDDLE << 16) | \
